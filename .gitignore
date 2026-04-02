@@ -11,6 +11,7 @@ landmark_images/
 # Checkpoints intermedios de entrenamiento
 checkpoints/best_val_loss.pt
 checkpoints/model_transfer.pt
+src/untitled
 
 # Paquetes generados
 submission_*.tar.gz
