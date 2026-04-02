@@ -1,0 +1,19 @@
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+__pycache__/
+*.pyc
+*:Zone.Identifier
+
+# Dataset pesado
+landmark_images/
+
+# Checkpoints intermedios de entrenamiento
+checkpoints/best_val_loss.pt
+checkpoints/model_transfer.pt
+
+# Paquetes generados
+submission_*.tar.gz
+
+# Archivos del sistema
+.DS_Store
